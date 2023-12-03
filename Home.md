@@ -1,3 +1,5 @@
+[Video - Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/g_corredor2_uniandes_edu_co/EZpLpkd_jjZFvUYHYU29HpoBA8TV-rBoG_GyN75s8MZtvw?e=IomIaU)
+
 A continuación se enumeran los pros y contras de las herramientas escogidas para esta iteración de pruebas.
 
 # Cypress
