@@ -2,7 +2,7 @@ A continuación se enumeran los pros y contras de las herramientas escogidas par
 
 # Cypress
 ## Pros
-- Es una herramienta open source y no requiere de una licencia para su uso
+- Es una herramienta open source y no requiere del pago de una licencia para su uso
 - Cuenta con amplia documentación para entender su funcionamiento
 - Fácil de aprender
 - Funciona con uno de los lenguajes más usados en la industria como lo es Javascript
@@ -12,9 +12,16 @@ A continuación se enumeran los pros y contras de las herramientas escogidas par
 
 # Backstopjs
 ## Pros
-- Es una herramienta open source y no requiere de una licencia para su uso
+- Es una herramienta open source y no requiere del pago de una licencia para su uso
 - Funciona con uno de los lenguajes más usados en la industria como lo es Javascript
 - Genera un reporte que facilita la revisión de las diferencias visuales
 ## Contras
 - Su documentación no es muy extensa
 - Se requiere investigar a profundidad el código fuente de la herramienta para adaptarlo a nuestras necesidades
+
+# Fakerjs
+## Pros
+- Es una herramienta open source y no requiere del pago de una licencia para su uso
+- Cuenta con una amplia variedad de módulos para generar datos pseudo aleatorios
+## Contras
+- Hasta el momento no se han detectado puntos en contra del uso de faker.js como herramienta de generación de datos de prueba
